@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": " Adanasalatasi.aternos.me",
+    "port": 37564,
     "version": "",
     "try-creative": false
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "mete hazretlerine tesekkur edin!",
+        "metenin kolesi",
+        "pro mete tarafindan yapildi!"
       ]
     },
     "chat-log": true,
